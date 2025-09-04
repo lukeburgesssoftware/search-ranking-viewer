@@ -1,0 +1,6 @@
+@SearchScraper_HostAddress = http://localhost:5089
+
+GET {{SearchScraper_HostAddress}}/pageranks/
+Accept: application/json
+
+###

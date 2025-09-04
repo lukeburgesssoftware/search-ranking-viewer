@@ -1,0 +1,74 @@
+@import './base.css';
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-weight: normal;
+}
+
+.green {
+  color: var(--vt-green);
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  button:hover:enabled {
+    background-color: var(--vt-green);
+    cursor: pointer;
+  }
+}
+
+body {
+  display: flex;
+  padding: 80px;
+}
+
+#app {
+  grid-template-columns: 1fr 1fr;
+  padding: 0 2rem;
+  width: 50%;
+  min-width: 400px;
+}
+
+@media screen and (max-width: 700px) {
+  #app {
+    width: 100%;
+    min-width: none;
+  }
+
+  body {
+    padding: 10px;
+    padding-top: 50px;
+  }
+}
+
+input {
+  border-style: solid;
+  border-color: var(--vt-c-white-soft);
+  border-width: 2px;
+  border-radius: 100px;
+  background-color: var(--vt-c-black);
+  height: 50px;
+  color: var(--vt-c-white-soft);
+  font-size: 1.5rem;
+  padding: 10px;
+  width: 100%;
+}
+
+input:disabled {
+  color: var(--color-border);
+  border-color: var(--color-border);
+}
+
+button {
+  font-size: 1.3rem;
+  font-weight: bold;
+  border-style: solid;
+  border-color: var(--vt-c-black);
+  border-radius: 50px;
+  border-width: 2px;
+  padding: 10px;
+  transition: 0.4s;
+  background-color: var(--vt-c-white-soft);
+}
